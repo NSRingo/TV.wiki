@@ -1,9 +1,9 @@
 > ⚠️ 不支持 🇨🇳中国大陆 的 App Store 账号
 
-# 简介
+## 简介
   * 保持模块启用，即可自定义TV app功能与语言支持。
 
-# 使用说明
+## 使用说明
   * 如启用本模块后重新打开`Apple TV`未生效，可按照下列步骤激活:
     1. 打开`TV app`(`TV`或`视频`)
     2. 点击右上角头像
@@ -17,7 +17,7 @@
     9. 如没有请完全重开一次app
     10. Enjoy
 
-# 功能列表
+## 功能列表
   * 混合区域支持
     * 默认混合账号所在区(`立即观看`、`电影`)，新加坡(`tv+`、`原创内容`、`搜索`、`人物`)，美国(`电视节目`、`体育节目`、`儿童`)三个地区的内容
       * 港澳台地区账号，拥有tv+订阅的，可以收看美区tv+的`体育节目`直播内容（如最新内置的MLB联赛直播）
@@ -45,8 +45,8 @@
     - [x] 资料库
     - [x] 搜索
 
-# 安装链接
-## 🆕V3版
+## 安装链接
+### 🆕V3版
   * Loon:
     * 🆕点击一键安装: [TV.plugin](https://www.nsloon.com/openloon/import?plugin=https://github.com/NSRingo/TV/releases/latest/download/TV.plugin " iRingo: 📺 TV app") 
     * `插件`链接: [TV.plugin](../releases/latest/download/TV.plugin " iRingo: 📺 TV app")
@@ -61,7 +61,7 @@
     * 🆕点击一键安装: [TV.stoverride](https://link.stash.ws/install-override/github.com/NSRingo/TV/releases/latest/download/TV.stoverride " iRingo: 📺 TV app")
     * `覆写`链接: [TV.stoverride](../releases/latest/download/TV.stoverride " iRingo: 📺 TV app")
 
-## V1版
+### V1版
   * 已归档，不再更新
   * Loon:
     * [Apple_TV.plugin](../raw/main/archive/modules/Apple_TV.plugin " Enable Apple TV app") 
@@ -73,7 +73,7 @@
   * Stash:
     * [Apple_TV.stoverride](../raw/main/archive/modules/Apple_TV.stoverride " Enable Apple TV app")
 
-# 更新日志
+## 更新日志
   * v3.0.0
     * 优化与修复
       1. 重构代码

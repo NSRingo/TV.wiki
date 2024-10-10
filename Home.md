@@ -1,4 +1,6 @@
+<!--ignore:start-->
 > ⚠️ 不支持 🇨🇳中国大陆 的 App Store 账号
+<!--ignore:end-->
 
 ## 简介
 * 保持模块启用，即可自定义TV app功能与语言支持。

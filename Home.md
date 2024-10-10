@@ -45,6 +45,7 @@
   - [x] 资料库
   - [x] 搜索
 
+<!--ignore:start-->
 ## 安装链接
 ### 🆕V3版
 * Loon:
@@ -75,6 +76,7 @@
 * Stash:
   * [Apple_TV.stoverride](../raw/main/archive/modules/Apple_TV.stoverride " Enable Apple TV app")
 </details>
+<!--ignore:end-->
 
 ## 更新日志
 * v3.0.0

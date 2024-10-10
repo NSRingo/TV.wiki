@@ -62,7 +62,9 @@
   * `覆写`链接: [TV.stoverride](../releases/latest/download/TV.stoverride " iRingo: 📺 TV app")
 
 ### V1版
-* 已归档，不再更新
+<details>
+  <summary>已归档，不再更新</summary>
+
 * Loon:
   * [Apple_TV.plugin](../raw/main/archive/modules/Apple_TV.plugin " Enable Apple TV app") 
 * Quantumult X:
@@ -72,6 +74,7 @@
   * 语言为英语(EN):[Apple_TV_EN.sgmodule](../raw/main/archive/modules/Apple_TV_EN.sgmodule " Enable Apple TV app")
 * Stash:
   * [Apple_TV.stoverride](../raw/main/archive/modules/Apple_TV.stoverride " Enable Apple TV app")
+</details>
 
 ## 更新日志
 * v3.0.0
